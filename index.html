@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A9 Hub 国服资料库：狂野飙车 9 竞速传奇车辆百科与赛道数据，收录国服 353 辆赛车、22 个地区、263 条赛道，免登录查阅。"
+    />
+    <meta name="theme-color" content="#040609" />
+    <title>A9 Hub · 车辆百科与赛道数据（国服）</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        var d = document.documentElement;
+        try {
+          var saved = localStorage.getItem("a9-theme-v22");
+          var t = saved === "light" ? "light" : "dark";
+          d.dataset.theme = t;
+          var pal = localStorage.getItem("a9-palette") || "default";
+          d.dataset.pal = pal === "sakura" ? "sakura" : "default";
+          var m =
+            localStorage.getItem("a9-motion") ||
+            (matchMedia("(prefers-reduced-motion: reduce)").matches
+              ? "reduce"
+              : "");
+          if (m === "reduce") d.dataset.motion = "reduce";
+        } catch (e) {
+          d.dataset.theme = "dark";
+          d.dataset.pal = "default";
+        }
+      })();
+    </script>
+    <script src="./pages-bootstrap.js"></script>
+    <script src="./offline-guard.js"></script>
+    <link rel="stylesheet" crossorigin href="./web-assets/index-Bhh8R6kQ.css" />
+    <link rel="stylesheet" href="./offline-extra.css" />
+    <link rel="modulepreload" crossorigin href="./web-assets/motion-B2TbziCC.js" />
+    <script type="module" crossorigin src="./web-assets/index-pY2mxjxJ.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

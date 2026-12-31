@@ -1,0 +1,6 @@
+import{j as r}from"./motion-B2TbziCC.js";import{c as t}from"./index-pY2mxjxJ.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=t("Smartphone",[["rect",{width:"14",height:"20",x:"5",y:"2",rx:"2",ry:"2",key:"1yt0o3"}],["path",{d:"M12 18h.01",key:"mhygvu"}]]);function n({title:e,description:i,compact:a=!1}){return r.jsxs("div",{className:"between",style:{padding:a?"12px 16px":"15px 18px",borderRadius:"var(--r-md)",background:"var(--surface-soft)",border:"1px dashed var(--line-2)",gap:14},children:[r.jsxs("div",{className:"row",style:{gap:11,flexWrap:"nowrap",minWidth:0},children:[r.jsx("div",{style:{width:32,height:32,borderRadius:9,background:"var(--surface-2)",border:"1px solid var(--line)",color:"var(--text-2)",display:"grid",placeItems:"center",flexShrink:0},children:r.jsx(d,{size:15})}),r.jsxs("div",{style:{minWidth:0},children:[r.jsx("div",{style:{fontSize:13,fontWeight:600,color:"var(--text)"},children:e}),r.jsx("div",{style:{fontSize:12,color:"var(--text-3)",marginTop:2},children:i})]})]}),r.jsx("span",{style:{flexShrink:0,fontSize:11.5,color:"var(--text-3)",padding:"4px 10px",borderRadius:8,border:"1px solid var(--line)",background:"var(--surface)",whiteSpace:"nowrap"},children:"小程序端 · 搜「A9 助手」"})]})}export{n as M};
