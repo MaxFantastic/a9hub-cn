@@ -96,3 +96,9 @@ html[data-theme="light"] .offline-toast { background: rgba(255, 255, 255, 0.97);
   .offline-footer-in em { margin-left: 6px; }
   .offline-footer-meta { line-height: 1.7; }
 }
+
+/* The site's fixed mobile tab bar sits outside the app shell. Reserve room below
+   our injected footer so its second line is never covered at the end of a page. */
+@media (max-width: 859.98px) {
+  .offline-footer { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
+}

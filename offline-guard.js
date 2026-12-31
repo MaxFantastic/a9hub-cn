@@ -97,15 +97,25 @@
   // Hide them (their modal depends on a separate tuning table). The encyclopedia's
   // own 性能 / 开法·物理 / 养成 tabs remain fully available.
   var sweepScheduled = false;
+  function hideElement(el) {
+    if (el && !el.classList.contains('offline-hide')) el.classList.add('offline-hide');
+  }
   function sweepOutOfScope() {
     sweepScheduled = false;
+    // The car-list hero shows counters for the removed 3D showroom and local garage.
+    // Keep the live hit counter, remove the unrelated counters and import action.
+    var staleMeta = document.querySelectorAll('.wtc-meta-strip > span:not(:first-child), .wtc-inline-action');
+    for (var m = 0; m < staleMeta.length; m++) hideElement(staleMeta[m]);
     var buttons = document.querySelectorAll('button');
     for (var i = 0; i < buttons.length; i++) {
       var b = buttons[i];
       var txt = (b.textContent || '').replace(/\s+/g, ' ').trim();
       if (txt === '改装' || txt === '改装模拟' || txt === '打开互动改装模拟器') {
-        if (!b.classList.contains('offline-hide')) b.classList.add('offline-hide');
+        hideElement(b);
       }
+      // The local-garage filter only filters an imported garage, which is not part of
+      // this CN encyclopedia build. Hide the toolbar entry.
+      if (b.classList.contains('wtc-tool-btn') && txt.indexOf('车库') !== -1) hideElement(b);
     }
   }
   function scheduleSweep() {
